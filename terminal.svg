@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-label="Karan Singh Manhas, Cloud and DevOps Engineer. Build, deploy and monitor.">
+<defs>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#153829"/></pattern>
+<style>
+text{font-family:'DejaVu Sans Mono',monospace;fill:#dcfce7}
+.green{fill:#52ff9a}.dim{fill:#90b6a1}
+@media(prefers-reduced-motion:no-preference){
+#typed{animation:type 2.4s steps(23) both}
+@keyframes type{from{width:0}to{width:362px}}
+#cursor{animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+#flow{animation:move 3s linear infinite}
+@keyframes move{to{stroke-dashoffset:-100}}
+}
+</style>
+<clipPath id="mask"><rect id="typed" x="45" y="176" width="362" height="42"/></clipPath>
+</defs>
+<rect width="1100" height="320" rx="16" fill="#050c09"/>
+<rect x="650" y="50" width="450" height="265" fill="url(#dots)"/>
+<g fill="#52ff9a"><circle cx="30" cy="25" r="6"/><circle cx="52" cy="25" r="6" opacity=".6"/><circle cx="74" cy="25" r="6" opacity=".3"/></g>
+<path d="M0 50H1100" stroke="#214432"/>
+<text x="550" y="31" font-size="16" text-anchor="middle" class="dim">karan@cloud  ~/infrastructure</text>
+<text x="45" y="100" font-size="21" class="green">$ whoami</text>
+<text x="42" y="159" font-size="49" font-weight="bold">Karan Singh Manhas</text>
+<text x="45" y="205" font-size="26" class="green" clip-path="url(#mask)">Cloud &amp; DevOps Engineer</text>
+<rect id="cursor" x="412" y="184" width="12" height="24" fill="#52ff9a"/>
+<text x="46" y="273" font-size="19" class="dim">[ AWS Certified Cloud Practitioner ]</text>
+<g fill="none" stroke="#52ff9a" stroke-width="2.5" stroke-linejoin="round">
+<path d="M760 194H973 Q1020 194 1020 155 Q1020 116 975 116 C960 53 862 55 844 116 Q799 92 780 135 C721 126 710 194 760 194Z" fill="#071c12"/>
+<path d="M874 194V221H760V243M874 221H988V243M874 221V243" stroke="#25724a"/>
+<path id="flow" d="M874 194V221H760V243M874 221H988V243M874 221V243" stroke-dasharray="8 17"/>
+<path d="M842 127L861 142L842 157M871 158H903" stroke-width="5"/>
+</g>
+<g text-anchor="middle" font-size="17"><text x="760" y="267">build</text><text x="874" y="267">deploy</text><text x="988" y="267">monitor</text></g>
+</svg>
