@@ -14,13 +14,19 @@ I'm also pursuing an **M.Tech in Computer Science and Engineering** at Lovely Pr
 
 ### 01 · Autonomous AI-Driven Cloud-Native CI/CD & Observability Pipeline
 
+`Jira` `n8n` `Bedrock` `Jenkins` `Docker` `Kubernetes`
+
 Jira Cloud webhooks trigger a self-hosted n8n workflow. A model on Amazon Bedrock reads the requirement, inspects the repository and commits code changes to main. Jenkins builds the Docker image and rolls it out on Kubernetes, with Prometheus and Grafana monitoring the result.
 
 ### 02 · AI-Powered Missing Child Recognition System on AWS
 
+`S3` `Lambda` `Rekognition` `IAM` `CloudWatch`
+
 Uploads to S3 trigger Lambda, and Amazon Rekognition compares each image against an indexed face collection. Matches return a similarity score; unknown faces are flagged for administrator review.
 
 ### 03 · MERN Stack CI/CD Deployment Pipeline
+
+`Terraform` `Jenkins` `SonarQube` `Argo CD` `Kubernetes`
 
 Terraform provisions the infrastructure, Jenkins runs builds and SonarQube checks, and Argo CD deploys the containerized app to Kubernetes, with Grafana dashboards for availability and performance.
 
@@ -41,10 +47,10 @@ Terraform provisions the infrastructure, Jenkins runs builds and SonarQube check
 
 [![Public GitHub activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KaranManhas22&theme=github_dark)](https://github.com/KaranManhas22?tab=overview)
 
-<img src="./aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner badge" width="140">
-
 <details>
 <summary>Verify my AWS certification</summary>
+
+<img src="./aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner badge" width="140">
 
 AWS Certified Cloud Practitioner (CLF-C02) · [AWS verification portal](https://aws.amazon.com/verification)
 
